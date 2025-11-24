@@ -1,0 +1,49 @@
+[INFO] Pre-processing reference file...
+[INFO] Detected GNV1B file: GNV1B_2020-01-07_C_04.txt; converting to temporary POS
+[INFO] Successfully parsed 8640 entries from GNV1B_2020-01-07_C_04.txt
+[INFO] Successfully wrote POS file with velocity data: C:\Users\RioBlue\AppData\Local\Temp\tmpmbh1dye5\GNV1B_2020-01-07_C_04.pos
+[INFO] Parsed 8640 records for REFERENCE
+[INFO] Time span: 2020-01-07 00:00:00 to 2020-01-07 23:59:50
+[INFO] Processing file: F:\grace_2020_batch\runDataSPP_2020_LS\result\GPS1B_2020-01-07_C_04.rnx.pos (Label: LS)
+[INFO] Parsed 8640 records for LS
+[INFO] Time span: 2020-01-07 00:00:00 to 2020-01-07 23:59:50
+[INFO] Satellite count difference file created: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\LS_ns_diff.txt (Differences: 5694)
+[INFO] Computing residuals (LS):
+[INFO] Reference epochs: 8640
+[INFO] Compare epochs  : 8640
+[INFO] Matched residuals: 8280/8640
+[INFO] Processing file: F:\grace_2020_batch\runDataSPP_2020_IDR\result\GPS1B_2020-01-07_C_04.rnx.pos (Label: IDR)
+[INFO] Parsed 8640 records for IDR
+[INFO] Time span: 2020-01-07 00:00:00 to 2020-01-07 23:59:50
+[INFO] Satellite count difference file created: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\IDR_ns_diff.txt (Differences: 5694)
+[INFO] Computing residuals (IDR):
+[INFO] Reference epochs: 8640
+[INFO] Compare epochs  : 8640
+[INFO] Matched residuals: 8280/8640
+[INFO] Residual statistics (RTN frame):
+[INFO] LS:
+[INFO]                     R          T          N
+[INFO] RMSE            2.727      1.093      0.881
+[INFO] Max            23.984      9.397      5.635
+[INFO] Record count: 8280
+[INFO] IDR:
+[INFO]                     R          T          N
+[INFO] RMSE            2.727      1.093      0.881
+[INFO] Max            23.984      9.397      5.635
+[INFO] Record count: 8280
+[INFO] Running jump detection (R/T/N)...
+[INFO] Detected 38 jump points for LS
+[INFO] Saved jump-point file: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\LS_jumps.txt
+[INFO] Detected 38 jump points for IDR
+[INFO] Saved jump-point file: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\IDR_jumps.txt
+[INFO] Summary metrics saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\summary_metrics.json
+[INFO] CDF figure saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\plot\cdf_methods.png
+[INFO] CDF figure saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\diff\cdf_methods.png
+[INFO] CDF quantiles saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\cdf_quantiles.txt
+[INFO] Saved comparison figure: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\diff\residuals_compare_01.png
+[INFO] Saved individual figure: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\plot\LS_residuals_01.png
+[INFO] Saved individual figure: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\plot\IDR_residuals_01.png
+[INFO] Report written to: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\report.txt
+[INFO] No parsing anomalies detected.
+[INFO] Residual data written to: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\LS_residuals.txt
+[INFO] Residual data written to: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200107\report\IDR_residuals.txt

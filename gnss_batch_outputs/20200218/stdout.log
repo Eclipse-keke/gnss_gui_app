@@ -1,0 +1,49 @@
+[INFO] Pre-processing reference file...
+[INFO] Detected GNV1B file: GNV1B_2020-02-18_C_04.txt; converting to temporary POS
+[INFO] Successfully parsed 8640 entries from GNV1B_2020-02-18_C_04.txt
+[INFO] Successfully wrote POS file with velocity data: C:\Users\RioBlue\AppData\Local\Temp\tmpa9nnxd8z\GNV1B_2020-02-18_C_04.pos
+[INFO] Parsed 8640 records for REFERENCE
+[INFO] Time span: 2020-02-18 00:00:00 to 2020-02-18 23:59:50
+[INFO] Processing file: F:\grace_2020_batch\run_gamp3_spp_doElev\result_GAMP3\GPS1B_2020-02-18_C_04.rnx.pos (Label: do_Elev)
+[INFO] Parsed 7389 records for do_Elev
+[INFO] Time span: 2020-02-18 00:00:00 to 2020-02-18 23:59:50
+[INFO] Satellite count difference file created: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\do_Elev_ns_diff.txt (Differences: 6261)
+[INFO] Computing residuals (do_Elev):
+[INFO] Reference epochs: 8640
+[INFO] Compare epochs  : 7389
+[INFO] Matched residuals: 7206/8640
+[INFO] Processing file: F:\grace_2020_batch\run_gamp3_spp_new\result_GAMP3\GPS1B_2020-02-18_C_04.rnx.pos (Label: no_Elev)
+[INFO] Parsed 7387 records for no_Elev
+[INFO] Time span: 2020-02-18 00:00:00 to 2020-02-18 23:59:50
+[INFO] Satellite count difference file created: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\no_Elev_ns_diff.txt (Differences: 6267)
+[INFO] Computing residuals (no_Elev):
+[INFO] Reference epochs: 8640
+[INFO] Compare epochs  : 7387
+[INFO] Matched residuals: 7204/8640
+[INFO] Residual statistics (RTN frame):
+[INFO] do_Elev:
+[INFO]                     R          T          N
+[INFO] RMSE            8.455      3.890      2.487
+[INFO] Max            80.330     70.048     31.235
+[INFO] Record count: 7206
+[INFO] no_Elev:
+[INFO]                     R          T          N
+[INFO] RMSE            8.459      3.894      2.488
+[INFO] Max            80.330     70.048     31.235
+[INFO] Record count: 7204
+[INFO] Running jump detection (R/T/N)...
+[INFO] Detected 77 jump points for do_Elev
+[INFO] Saved jump-point file: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\do_Elev_jumps.txt
+[INFO] Detected 77 jump points for no_Elev
+[INFO] Saved jump-point file: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\no_Elev_jumps.txt
+[INFO] Summary metrics saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\summary_metrics.json
+[INFO] CDF figure saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\plot\cdf_methods.png
+[INFO] CDF figure saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\diff\cdf_methods.png
+[INFO] CDF quantiles saved: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\cdf_quantiles.txt
+[INFO] Saved comparison figure: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\diff\residuals_compare_01.png
+[INFO] Saved individual figure: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\plot\do_Elev_residuals_01.png
+[INFO] Saved individual figure: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\plot\no_Elev_residuals_01.png
+[INFO] Report written to: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\report.txt
+[INFO] No parsing anomalies detected.
+[INFO] Residual data written to: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\do_Elev_residuals.txt
+[INFO] Residual data written to: F:\gnss_analysis_gui\gnss_gui_app\gnss_batch_outputs\20200218\report\no_Elev_residuals.txt

@@ -1,0 +1,35 @@
+GNSS residual comparison report (RTN frame)==================================================
+
+Generated on: 2025-11-20 12:02:11
+
+Statistics:
+------------------------------
+
+do_Elev:
+                    R          T          N
+RMSE            8.455      3.890      2.487
+Max            80.330     70.048     31.235
+Record count: 7206
+
+no_Elev:
+                    R          T          N
+RMSE            8.459      3.894      2.488
+Max            80.330     70.048     31.235
+Record count: 7204
+
+
+Jump Detection (RTN):
+------------------------------
+do_Elev: 77 jumps detected
+no_Elev: 77 jumps detected
+
+
+Satellite count differences:
+------------------------------
+do_Elev: 6261 epochs with different satellite counts (see do_Elev_ns_diff.txt)
+no_Elev: 6267 epochs with different satellite counts (see no_Elev_ns_diff.txt)
+
+
+Parsing anomalies:
+------------------------------
+No parsing anomalies detected.

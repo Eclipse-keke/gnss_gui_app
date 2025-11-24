@@ -1,0 +1,36 @@
+GNSS residual comparison report (RTN frame)==================================================
+
+Generated on: 2025-11-18 19:37:08
+
+Statistics:
+------------------------------
+
+GPS1B_2020-02-18_C_04_new_251118比对:
+                    R          T          N
+RMSE            0.048      0.056      0.063
+Max             1.184      1.104      0.779
+Record count: 8228
+
+GPS1B_2020-02-18_C_04_old_251118比对_2:
+                    R          T          N
+RMSE            1.199      1.001      1.196
+Max            63.292     49.275     58.034
+Record count: 8194
+
+
+Jump Detection (RTN):
+------------------------------
+GPS1B_2020-02-18_C_04_new_251118比对: 49 jumps detected
+GPS1B_2020-02-18_C_04_old_251118比对_2: 45 jumps detected
+
+
+Satellite count differences:
+------------------------------
+GPS1B_2020-02-18_C_04_new_251118比对: 7134 epochs with different satellite counts (see GPS1B_2020-02-18_C_04_new_251118比对_ns_diff.txt)
+GPS1B_2020-02-18_C_04_old_251118比对_2: 7193 epochs with different satellite counts (see GPS1B_2020-02-18_C_04_old_251118比对_2_ns_diff.txt)
+
+
+Parsing anomalies:
+------------------------------
+GPS1B_2020-02-18_C_04_new_251118比对: 52 line(s) skipped because parts[5] == 0 (see parse_anomalies.txt)
+GPS1B_2020-02-18_C_04_old_251118比对_2: 86 line(s) skipped because parts[5] == 0 (see parse_anomalies.txt)

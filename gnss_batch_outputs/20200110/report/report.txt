@@ -1,0 +1,36 @@
+GNSS residual comparison report (RTN frame)==================================================
+
+Generated on: 2025-10-30 19:10:13
+
+Statistics:
+------------------------------
+
+LS:
+                    R          T          N
+RMSE            1.807      0.975      0.980
+Max            13.717     11.838     10.132
+Record count: 8196
+
+IDR:
+                    R          T          N
+RMSE            1.807      0.975      0.980
+Max            13.717     11.838     10.132
+Record count: 8196
+
+
+Jump Detection (RTN):
+------------------------------
+LS: 25 jumps detected
+IDR: 25 jumps detected
+
+
+Satellite count differences:
+------------------------------
+LS: 5494 epochs with different satellite counts (see LS_ns_diff.txt)
+IDR: 5495 epochs with different satellite counts (see IDR_ns_diff.txt)
+
+
+Parsing anomalies:
+------------------------------
+IDR: 1 line(s) skipped because parts[5] == 0 (see parse_anomalies.txt)
+LS: 1 line(s) skipped because parts[5] == 0 (see parse_anomalies.txt)
